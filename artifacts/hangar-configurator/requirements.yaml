@@ -1,0 +1,19 @@
+packages:
+  "framer-motion": "Smooth animations for UI panels and dialogs"
+  "uuid": "Unique ID generation for hangar openings and projects"
+  "@types/uuid": "TypeScript definitions for uuid"
+  "html2canvas": "Capturing 3D canvas and UI for PDF/Image export"
+  "jspdf": "Generating commercial proposal PDFs"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility for merging tailwind classes without style conflicts"
+
+images:
+  - path: "artifacts/hangar-configurator/public/images/logo-abstract.png"
+    description: "Minimal geometric 3D logo mark for an industrial steel structures application, sharp angles, dark slate and amber orange colors, transparent background"
+    aspect_ratio: "1:1"
+
+notes:
+  - The application is a pure frontend tool with 3D rendering capabilities using React Three Fiber.
+  - State is managed globally via Zustand with localStorage persistence.
+  - There are no backend APIs required.
+  - gl.domElement preserveDrawingBuffer is required for html2canvas to capture the 3D scene correctly.
